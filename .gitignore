@@ -1,0 +1,41 @@
+########################
+# Maven / Build Output #
+########################
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+###################
+# IDE Directories #
+###################
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+############
+# Java etc #
+############
+*.class
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary / backup files
+*.tmp
+*.bak
+*.swp
+
+# Local config (if you add any)
+*.env
+*.local.properties
